@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/DSeT%20Master%20logo.svg" alt="DSeT Academy &amp; Consulting — project visual" width="156">
+  <img src="docs/readme/project-art.webp" alt="Miniature storefront opening into a digital training workshop" width="220">
 </p>
 
 <h1 align="center">DSeT Academy &amp; Consulting</h1>
